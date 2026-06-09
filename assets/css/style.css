@@ -1,0 +1,45 @@
+.navbar {
+  background-color: aquamarine;
+}
+
+.main-nav {
+  font-size: 25px;  
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  list-style: none;
+  margin: 5px;
+  padding: 5px;
+  gap: 10px;
+}
+
+.character-section {
+  display: flex;
+  /* border: 3px solid red; */
+  width: 80%;
+  margin: 10px auto;
+  padding: 1em;
+  justify-content: space-between;
+  gap: 50px;
+  align-items: flex-start;
+  background-color: #aee2ff;
+  border-radius: 25px;
+}
+
+.character-section a {
+    background-color: #7288AE;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.character-text {
+  /* border: 3px solid blue; */
+}
+
+.character-image {
+  /* border: 3px solid green; */
+}
+
+.character-image img {
+  width: 250px;
+}
